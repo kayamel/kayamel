@@ -6,7 +6,7 @@
 - 👯 I’m looking to collaborate on **AI & Deep Learning Projects**
 - 🤝 I’m looking for help with **Deep Learning Architectures**
 - 💬 Ask me about **Python, C#, PHP, SQL, Linux & Web Security**
-- 📫 How to reach me **kmelisa194@gmail.com**
+- 📫 **How to reach me:** Connect with me on [LinkedIn](https://www.linkedin.com/in/melissakaya/)
 
 ###
 
@@ -14,9 +14,7 @@
   <a href="https://linkedin.com/in/melissakaya" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
   </a>
- <a href="https://www.linkedin.com/in/melissakaya" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-</a>
+ 
 </div>
 
 ###
